@@ -117,10 +117,10 @@ node-bin-setup@^1.0.0:
   version "1.0.6"
   resolved "https://registry.yarnpkg.com/node-bin-setup/-/node-bin-setup-1.0.6.tgz#4b5c9bb937ece702d7069b36ca78af4684677528"
 
-node@6.17.1:
-  version "6.17.1"
-  resolved "https://registry.yarnpkg.com/node/-/node-6.17.1.tgz#78744d29b75051b3a23e9f5e3252d4798364a7d1"
-  integrity sha512-UxUxZs9fRPqJMtnC46HZSc1v+kKci2aAwgns9b3DZsolIrrgOwUqUoJu0gA8XiOgv0l7EnFNSg9t0NfLpIBf4g==
+node@26.15.1:
+  version "26.15.1"
+  resolved "https://registry.yarnpkg.com/node/-/node-26.15.1.tgz#236b339865e1a79b96d6d89bc02c00999a3606b7"
+  integrity sha512-9+xegYX8j43ppHYU3sUkuXiI8N10TLEgk0l3w78QocK/a29O3WLFmiLsY15ZTE38XyjWuLCEnhuuVJLLHojVhA==
   dependencies:
     node-bin-setup "^1.0.0"
 
